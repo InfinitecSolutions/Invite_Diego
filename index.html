@@ -402,6 +402,65 @@
       border: 0;
     }
 
+    /* ========== CÓDIGO DE VESTIMENTA ========== */
+    .dresscode {
+      text-align: center;
+    }
+
+    .dresscode .icono-formal {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 72px;
+      height: 72px;
+      margin: 0 auto 16px;
+      border-radius: 50%;
+      background: rgba(42, 157, 143, 0.12);
+      border: 1px solid rgba(212, 175, 55, 0.35);
+    }
+
+    .dresscode .icono-formal svg {
+      width: 36px;
+      height: 36px;
+      stroke: #d4af37;
+      fill: none;
+      stroke-width: 1.8;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .dresscode .etiqueta {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.9rem;
+      font-weight: 700;
+      color: #d4af37;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      margin-bottom: 8px;
+    }
+
+    .dresscode .descripcion {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 0.95rem;
+      color: #a0b4c8;
+      max-width: 420px;
+      margin: 0 auto;
+      line-height: 1.7;
+    }
+
+    .dresscode .detalle {
+      display: inline-block;
+      margin-top: 16px;
+      padding: 10px 22px;
+      border: 1px dashed rgba(212, 175, 55, 0.4);
+      border-radius: 40px;
+      font-size: 0.82rem;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: #2a9d8f;
+      font-weight: 500;
+    }
+
     /* ========== MESA DE REGALOS ========== */
     .mesa-regalos {
       text-align: center;
@@ -433,13 +492,20 @@
       margin: 12px 0 6px;
     }
 
-    .evento-numero strong {
+    .evento-numero a {
       font-family: 'Playfair Display', serif;
       font-size: 1.5rem;
       letter-spacing: 2px;
       color: #ffffff;
       display: block;
       margin-top: 4px;
+      text-decoration: none;
+      transition: color 0.3s ease;
+    }
+
+    .evento-numero a:hover {
+      color: #d4af37;
+      text-decoration: underline;
     }
 
     .mesa-regalos .nota {
@@ -520,6 +586,7 @@
       .familia-bloque .nombres { font-size: 1.2rem; }
       .agradecimiento { font-size: 1.05rem; }
       .liverpool-logo svg { width: 110px; }
+      .dresscode .etiqueta { font-size: 1.5rem; }
     }
 
     @media (min-width: 900px) {
@@ -639,6 +706,30 @@
       </div>
     </section>
 
+    <!-- CÓDIGO DE VESTIMENTA -->
+    <section id="dresscode" class="reveal">
+      <div class="card dresscode">
+        <h2 style="font-size: 1.9rem; text-align: center; margin-bottom: 6px; color: #ffffff;">Código de Vestimenta</h2>
+        <div class="divisor"></div>
+
+        <div class="icono-formal">
+          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <!-- Traje / saco formal -->
+            <path d="M12 2 L7 6 L4 8 L6 14 L7 20 L12 18 L17 20 L18 14 L20 8 L17 6 L12 2 Z"/>
+            <path d="M12 2 L12 10"/>
+            <path d="M8 10 L12 12 L16 10"/>
+            <circle cx="12" cy="5" r="0.8" fill="#d4af37" stroke="none"/>
+          </svg>
+        </div>
+
+        <div class="etiqueta">Formal</div>
+        <p class="descripcion">
+          Te pedimos vestir de manera formal para acompañarnos en esta celebración tan especial.
+        </p>
+        <div class="detalle">Caballeros: traje · Damas: vestido formal</div>
+      </div>
+    </section>
+
     <!-- MESA DE REGALOS -->
     <section id="mesa-regalos" class="reveal">
       <div class="card mesa-regalos">
@@ -655,7 +746,7 @@
 
         <div class="evento-numero">
           Número de evento
-          <strong>60096069</strong>
+          <a href="https://mesaderegalos.liverpool.com.mx/milistaderegalos/60096069" target="_blank" rel="noopener noreferrer">60096069</a>
         </div>
 
         <p class="nota">Puedes consultar la mesa de regalos en liverpool.com.mx con el número de evento.</p>
@@ -846,7 +937,7 @@
       const asistentesInput = document.getElementById('asistentes');
       const familiaError = document.getElementById('familia-error');
       const asistentesError = document.getElementById('asistentes-error');
-      const WHATSAPP_NUMBER = '5215526839617'; // ⚠️ Número actualizado: 55 2883 9717
+      const WHATSAPP_NUMBER = '5215528839717';
 
       form.addEventListener('submit', (e) => {
         e.preventDefault();
