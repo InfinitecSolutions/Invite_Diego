@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
-  <title>XV Años · Diego Lozano Mateos</title>
+  <title>XV Años · Diego Iván Lozano Mateos</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
@@ -29,7 +29,6 @@
       pointer-events: none;
     }
 
-    /* Textura de ruido sutil (tendencia 2026: tactile realism) */
     .noise-overlay {
       position: fixed;
       top: 0; left: 0;
@@ -70,7 +69,6 @@
       transform: translateY(0);
     }
 
-    /* Revelado con máscara (clip-path) para títulos */
     .reveal-mask {
       opacity: 0;
       clip-path: inset(0 0 100% 0);
@@ -106,7 +104,7 @@
     }
 
     .hero h1 {
-      font-size: clamp(2.6rem, 13vw, 5rem);
+      font-size: clamp(2.2rem, 12vw, 4.6rem);
       line-height: 1.1;
       font-weight: 700;
       color: #ffffff;
@@ -116,7 +114,7 @@
 
     .hero .nombre {
       font-family: 'Great Vibes', cursive;
-      font-size: clamp(2.4rem, 9vw, 4rem);
+      font-size: clamp(2.2rem, 8vw, 3.8rem);
       font-weight: 400;
       color: #d4af37;
       margin: 0 0 20px;
@@ -143,7 +141,7 @@
       to { opacity: 1; transform: translateY(0); }
     }
 
-    /* ========== DESLIZA HACIA ABAJO (micro-interacción) ========== */
+    /* ========== DESLIZA HACIA ABAJO ========== */
     .desliza {
       display: flex;
       flex-direction: column;
@@ -404,6 +402,52 @@
       border: 0;
     }
 
+    /* ========== MESA DE REGALOS ========== */
+    .mesa-regalos {
+      text-align: center;
+    }
+
+    .liverpool-logo {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      margin: 18px auto 14px;
+      padding: 14px 28px;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(212, 175, 55, 0.25);
+      border-radius: 20px;
+    }
+
+    .liverpool-logo svg {
+      width: 140px;
+      height: auto;
+      display: block;
+    }
+
+    .evento-numero {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 1.1rem;
+      color: #d4af37;
+      letter-spacing: 1px;
+      margin: 12px 0 6px;
+    }
+
+    .evento-numero strong {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.5rem;
+      letter-spacing: 2px;
+      color: #ffffff;
+      display: block;
+      margin-top: 4px;
+    }
+
+    .mesa-regalos .nota {
+      font-size: 0.85rem;
+      color: #8a9aa8;
+      margin-top: 8px;
+    }
+
     /* ========== RSVP ========== */
     .rsvp-form {
       display: flex;
@@ -475,6 +519,7 @@
       .map-container iframe { height: 160px; }
       .familia-bloque .nombres { font-size: 1.2rem; }
       .agradecimiento { font-size: 1.05rem; }
+      .liverpool-logo svg { width: 110px; }
     }
 
     @media (min-width: 900px) {
@@ -484,7 +529,6 @@
       .familia-bloque { flex: 1 1 280px; }
     }
 
-    /* ========== REDUCED MOTION ========== */
     @media (prefers-reduced-motion: reduce) {
       .reveal, .reveal-mask { opacity: 1; transform: none; clip-path: none; transition: none; }
       .hero .subtitulo, .hero h1, .hero .nombre, .hero .fecha, .desliza { animation: none; opacity: 1; }
@@ -494,7 +538,6 @@
   </style>
 </head>
 <body>
-  <!-- FONDO NAVIDEÑO EN CAPAS -->
   <canvas id="bg-canvas"></canvas>
   <div class="noise-overlay"></div>
 
@@ -502,7 +545,7 @@
     <!-- HERO -->
     <section class="hero" id="inicio">
       <div class="subtitulo">Mis XV Años</div>
-      <h1>Diego Lozano Mateos</h1>
+      <h1>Diego Iván Lozano Mateos</h1>
       <div class="nombre">02 de Enero 2027</div>
       <div class="fecha">3:45 PM</div>
       <a href="#agradecimiento" class="desliza">
@@ -516,7 +559,7 @@
       <div class="card">
         <div class="agradecimiento">
           "Doy gracias a Dios por haberme permitido llegar a este día tan especial, por cada bendición recibida y por la familia que me ha acompañado. Que Él guíe mis pasos hacia adelante y llene de luz este nuevo capítulo de mi vida."
-          <div class="cita">— Con amor y fe, Diego</div>
+          <div class="cita">— Con amor y fe, Diego Iván</div>
         </div>
       </div>
     </section>
@@ -529,7 +572,7 @@
         <div class="familia-grid">
           <div class="familia-bloque">
             <div class="rol">Mis Padres</div>
-            <div class="nombres">Kenia Mateos<br>Luis Ángel Lozano Jiménez</div>
+            <div class="nombres">Kenia Lizbeth Mateos Morales<br>Luis Ángel Lozano Jiménez</div>
           </div>
           <div class="familia-bloque">
             <div class="rol">Mis Padrinos</div>
@@ -596,6 +639,33 @@
       </div>
     </section>
 
+    <!-- MESA DE REGALOS -->
+    <section id="mesa-regalos" class="reveal">
+      <div class="card mesa-regalos">
+        <h2 style="font-size: 1.9rem; text-align: center; margin-bottom: 6px; color: #ffffff;">Mesa de Regalos</h2>
+        <div class="divisor"></div>
+
+        <div class="liverpool-logo">
+          <svg viewBox="0 0 320 80" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Liverpool">
+            <rect width="320" height="80" fill="none"/>
+            <text x="0" y="58" font-family="Arial Black, Arial, sans-serif" font-size="52" font-weight="900" fill="#e6007e" letter-spacing="-2">Liverpool</text>
+            <path d="M2 70 Q 160 82 318 70" stroke="#e6007e" stroke-width="4" fill="none" stroke-linecap="round"/>
+          </svg>
+        </div>
+
+        <div class="evento-numero">
+          Número de evento
+          <strong>60096069</strong>
+        </div>
+
+        <p class="nota">Puedes consultar la mesa de regalos en liverpool.com.mx con el número de evento.</p>
+
+        <div style="margin-top: 18px;">
+          <a href="https://www.liverpool.com.mx/tienda/mesa-de-regalos" target="_blank" rel="noopener noreferrer" class="btn btn-sm">🎁 Ver mesa de regalos</a>
+        </div>
+      </div>
+    </section>
+
     <!-- RSVP -->
     <section id="rsvp" class="reveal">
       <div class="card">
@@ -626,7 +696,7 @@
     </section>
 
     <div style="text-align: center; margin-top: 40px; color: #4a5a6a; font-size: 0.78rem; letter-spacing: 2px;">
-      <p>Diego Lozano Mateos · XV Años · 02.01.2027</p>
+      <p>Diego Iván Lozano Mateos · XV Años · 02.01.2027</p>
     </div>
   </div>
 
@@ -638,8 +708,6 @@
       const canvas = document.getElementById('bg-canvas');
       const ctx = canvas.getContext('2d');
       let width, height;
-
-      // Capas: copos de nieve (fondo), luces navideñas (medio), destellos (frente)
       let snowflakes = [];
       let lights = [];
       let sparkles = [];
@@ -657,7 +725,6 @@
       }
 
       function initAll() {
-        // Copos de nieve
         snowflakes = [];
         for (let i = 0; i < SNOW_COUNT; i++) {
           snowflakes.push({
@@ -670,7 +737,6 @@
           });
         }
 
-        // Luces navideñas (puntos de colores que parpadean)
         lights = [];
         for (let i = 0; i < LIGHT_COUNT; i++) {
           lights.push({
@@ -683,7 +749,6 @@
           });
         }
 
-        // Destellos (estrellas pequeñas)
         sparkles = [];
         for (let i = 0; i < SPARKLE_COUNT; i++) {
           sparkles.push({
@@ -699,7 +764,6 @@
       function drawAll() {
         ctx.clearRect(0, 0, width, height);
 
-        // Capa 1: Copos de nieve
         snowflakes.forEach(s => {
           s.x += s.vx;
           s.y += s.vy;
@@ -713,7 +777,6 @@
           ctx.fill();
         });
 
-        // Capa 2: Luces navideñas parpadeantes
         lights.forEach(l => {
           l.phase += l.speed;
           const glow = Math.sin(l.phase) * 0.5 + 0.5;
@@ -728,7 +791,6 @@
           ctx.globalAlpha = 1;
         });
 
-        // Capa 3: Destellos
         sparkles.forEach(sp => {
           sp.phase += sp.speed;
           const twinkle = Math.sin(sp.phase) * 0.5 + 0.5;
@@ -784,7 +846,7 @@
       const asistentesInput = document.getElementById('asistentes');
       const familiaError = document.getElementById('familia-error');
       const asistentesError = document.getElementById('asistentes-error');
-      const WHATSAPP_NUMBER = '5215526839617';
+      const WHATSAPP_NUMBER = '5215528839717'; // ⚠️ Número actualizado: 55 2883 9717
 
       form.addEventListener('submit', (e) => {
         e.preventDefault();
@@ -808,7 +870,7 @@
           asistentesInput.style.borderColor = 'rgba(42,157,143,0.35)';
         }
         if (!valid) return;
-        const msg = `¡Hola! Confirmo nuestra asistencia a los XV años de Diego Lozano Mateos. Somos la familia ${familia} y asistiremos ${asistentes} personas.`;
+        const msg = `¡Hola! Confirmo nuestra asistencia a los XV años de Diego Iván Lozano Mateos. Somos la familia ${familia} y asistiremos ${asistentes} personas.`;
         window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`, '_blank');
       });
 
